@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dequebrada PE | Loja de Roupas Masculinas — Cohab, Cabo de Santo Agostinho</title>
+  <meta name="description" content="Dequebrada PE — Loja de roupas masculinas e streetwear na Cohab, Cabo de Santo Agostinho (PE). Av. Eraldo Barros de Souza, 112. Atendimento direto no WhatsApp (81) 99961-6035." />
+  <meta property="og:title" content="Dequebrada PE — Loja de Roupas Masculinas" />
+  <meta property="og:description" content="Streetwear e moda masculina na Cohab, Cabo de Santo Agostinho - PE. 5,0 ★ no Google. Confira a vitrine e consulte disponibilidade no WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Tipografia condensada de impacto + Sans-serif limpa + Monospace urbana -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Configuração customizada de cores e fontes no Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            void: '#0b0b0c',
+            graphite: '#161618',
+            ash: '#232326',
+            ice: '#f4f4f2',
+            acid: '#b8ff00',
+            muted: '#8e8e96'
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Dados Estruturados JSON-LD (SEO Local - ClothingStore) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Dequebrada PE - Loja de Roupas Masculinas",
+    "legalName": "Pablo Lima de Santana Oliveira Ltda.",
+    "taxID": "64.533.686/0001-69",
+    "foundingDate": "2026-01-16",
+    "description": "Comércio varejista de artigos do vestuário e acessórios masculinos com pegada urbana/streetwear na Cohab, Cabo de Santo Agostinho - PE.",
+    "telephone": "+55-81-99961-6035",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Eraldo Barros de Souza, 112 - Cohab",
+      "addressLocality": "Cabo de Santo Agostinho",
+      "addressRegion": "PE",
+      "postalCode": "54515-110",
+      "addressCountry": "BR"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Cabo de Santo Agostinho"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <style>
+    /* Base underground / textura sutil de ruído e grade */
+    body {
+      background-color: #0b0b0c;
+      color: #f4f4f2;
+      overflow-x: hidden;
+    }
+
+    .bg-grid-urban {
+      background-image:
+        linear-gradient(to right, rgba(244, 244, 242, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(244, 244, 242, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .noise-overlay {
+      background-image: radial-gradient(rgba(184, 255, 0, 0.06) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    /* Animação infinita da faixa marquee */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 24s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* Efeito de sombra sólida estilo pôster streetwear */
+    .btn-acid-shadow {
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-acid-shadow:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 4px 0px #f4f4f2;
+    }
+    .card-urban:hover {
+      border-color: #b8ff00;
+      transform: translateY(-4px);
+    }
+
+    /* Scrollbar discreta */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0b0b0c; }
+    ::-webkit-scrollbar-thumb { background: #2d2d31; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: #b8ff00; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-acid selection:text-void">
+
+  <!-- ==================== 1. HEADER FIXO ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-void/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Logo Tipográfico -->
+      <a href="#topo" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-acid text-void flex items-center justify-center font-display text-lg sm:text-xl tracking-wider group-hover:rotate-3 transition-transform">DQ</span>
+        <div class="leading-none">
+          <span class="block font-display text-xl sm:text-2xl tracking-wider text-ice">DEQUEBRADA <span class="text-acid">PE</span></span>
+          <span class="block font-mono text-[9px] sm:text-[10px] tracking-[0.22em] text-muted uppercase">Roupas Masculinas</span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden md:flex items-center gap-6 font-mono text-xs uppercase tracking-widest text-ice/80">
+        <a href="#vitrine" class="hover:text-acid transition-colors">Vitrine</a>
+        <a href="#marca" class="hover:text-acid transition-colors">A Marca</a>
+        <a href="#localizacao" class="hover:text-acid transition-colors">QG &amp; Horários</a>
+      </nav>
+
+      <!-- Status Dinâmico + CTA WhatsApp -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Indicador calculado via JS pelo horário real de Cabo de Santo Agostinho / Brasília -->
+        <div id="statusBadge" class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-graphite border border-white/10 font-mono text-[11px] uppercase tracking-wider">
+          <span id="statusDot" class="w-2 h-2 rounded-full bg-muted"></span>
+          <span id="statusText">Verificando...</span>
+        </div>
+
+        <a href="https://wa.me/5581999616035?text=Salve%20Dequebrada%20PE!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20as%20pe%C3%A7as%20dispon%C3%ADveis."
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-acid text-void font-mono font-bold text-xs uppercase tracking-wider btn-acid-shadow">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.41 1.3-1.94 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.43-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.57.34.07.13.07.72-.17 1.4Z"/>
+          </svg>
+          <span class="hidden sm:inline">WhatsApp</span>
+          <span class="sm:hidden">Zap</span>
+        </a>
+
+        <!-- Botão Menu Mobile -->
+        <button id="menuToggle" type="button" aria-label="Abrir menu"
+                class="md:hidden p-2.5 rounded-xl bg-graphite border border-white/10 text-ice hover:border-acid transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-graphite border-t border-white/10 px-4 py-4 space-y-3">
+      <div id="mobileStatusRow" class="flex items-center gap-2 pb-3 border-b border-white/10 font-mono text-xs uppercase tracking-wider">
+        <span id="statusDotMobile" class="w-2 h-2 rounded-full bg-muted"></span>
+        <span id="statusTextMobile">Verificando horário...</span>
+      </div>
+      <a href="#vitrine" class="block py-2 font-mono text-sm uppercase tracking-wider text-ice hover:text-acid">01 / Vitrine</a>
+      <a href="#marca" class="block py-2 font-mono text-sm uppercase tracking-wider text-ice hover:text-acid">02 / A Marca</a>
+      <a href="#localizacao" class="block py-2 font-mono text-sm uppercase tracking-wider text-ice hover:text-acid">03 / QG &amp; Horários</a>
+    </div>
+  </header>
+
+  <main id="topo" class="pt-16 sm:pt-20">
+    <!-- ==================== 2. HERO DE IMPACTO ==================== -->
+    <section class="relative overflow-hidden bg-grid-urban border-b border-white/10">
+      <!-- Glow sutil verde neon ao fundo -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-acid/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-white/5 blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <!-- Coluna Esquerda: Headline -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-graphite border border-white/15 font-mono text-[11px] uppercase tracking-widest text-ice/90">
+              <span class="text-acid font-bold">● COHAB • CABO / PE</span>
+              <span class="text-white/30">|</span>
+              <span>5,0 ★ NO GOOGLE</span>
+            </div>
+
+            <h1 class="font-display text-5xl sm:text-7xl lg:text-[5.5rem] leading-[0.94] tracking-wide uppercase text-ice">
+              MODA MASCULINA<br />
+              <span class="text-acid">COM PRESENÇA</span><br />
+              NA QUEBRADA.
+            </h1>
+
+            <p class="text-base sm:text-lg text-ice/75 max-w-xl leading-relaxed">
+              Loja de roupas masculinas na <strong class="text-ice">Av. Eraldo Barros de Souza, 112</strong>.
+              Peças selecionadas, caimento reto e atendimento direto no WhatsApp — sem enrolação.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <a href="#vitrine"
+                 class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-acid text-void font-mono font-bold text-sm uppercase tracking-wider btn-acid-shadow">
+                Ver Vitrine
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </a>
+              <a href="https://wa.me/5581999616035?text=Salve%20Dequebrada%20PE!%20Quero%20ver%20as%20novidades%20da%20loja."
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-graphite text-ice border border-white/20 hover:border-acid hover:text-acid transition-colors font-mono font-bold text-sm uppercase tracking-wider">
+                Chamar no WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Card/Poster Tipográfico Underground -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl bg-graphite border border-white/15 p-6 sm:p-8 noise-overlay shadow-2xl overflow-hidden">
+              <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-widest text-muted mb-6">
+                <span>EST. 16.01.2026</span>
+                <span class="px-2 py-0.5 rounded bg-acid/15 text-acid border border-acid/30">ATIVA</span>
+              </div>
+
+              <!-- Arte geométrica / selo SVG urbano -->
+              <div class="relative rounded-xl bg-void border border-white/10 p-6 text-center mb-6 overflow-hidden">
+                <svg class="w-24 h-24 mx-auto mb-3 text-acid" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                  <rect x="10" y="10" width="100" height="100" rx="18" stroke="currentColor" stroke-width="3" stroke-dasharray="10 6"/>
+                  <polygon points="60,24 94,86 26,86" stroke="#f4f4f2" stroke-width="3" fill="rgba(184,255,0,0.08)"/>
+                  <text x="60" y="76" text-anchor="middle" fill="#b8ff00" font-family="Anton, sans-serif" font-size="28" letter-spacing="2">DQ</text>
+                </svg>
+                <p class="font-display text-3xl sm:text-4xl tracking-wider text-ice uppercase">DEQUEBRADA PE</p>
+                <p class="font-mono text-xs tracking-[0.25em] text-muted uppercase mt-1">Streetwear &amp; Menswear</p>
+              </div>
+
+              <!-- Infos rápidas do QG -->
+              <div class="grid grid-cols-2 gap-3 font-mono text-xs">
+                <div class="rounded-xl bg-void/80 border border-white/10 p-3.5">
+                  <span class="block text-[10px] text-muted uppercase tracking-wider">Avaliação</span>
+                  <span class="block text-ice font-bold text-base mt-1">5,0 <span class="text-acid">★</span></span>
+                </div>
+                <div class="rounded-xl bg-void/80 border border-white/10 p-3.5">
+                  <span class="block text-[10px] text-muted uppercase tracking-wider">Seg – Sáb</span>
+                  <span class="block text-ice font-bold text-base mt-1">08h – 19h</span>
+                </div>
+                <div class="col-span-2 rounded-xl bg-void/80 border border-white/10 p-3.5 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="block text-[10px] text-muted uppercase tracking-wider">WhatsApp Direto</span>
+                    <span class="block text-ice font-bold text-sm mt-0.5">(81) 99961-6035</span>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-lg bg-acid/10 text-acid border border-acid/30 text-[10px] uppercase tracking-wider">Online</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faixa Marquee Urbana -->
+      <div class="bg-acid text-void border-t border-void/20 py-3 overflow-hidden select-none">
+        <div class="marquee-track font-display text-lg sm:text-xl tracking-widest uppercase">
+          <span class="px-6">MODA MASCULINA • COHAB • CABO DE SANTO AGOSTINHO • STREETWEAR PE • ATENDIMENTO NO WHATSAPP •</span>
+          <span class="px-6">MODA MASCULINA • COHAB • CABO DE SANTO AGOSTINHO • STREETWEAR PE • ATENDIMENTO NO WHATSAPP •</span>
+          <span class="px-6">MODA MASCULINA • COHAB • CABO DE SANTO AGOSTINHO • STREETWEAR PE • ATENDIMENTO NO WHATSAPP •</span>
+          <span class="px-6">MODA MASCULINA • COHAB • CABO DE SANTO AGOSTINHO • STREETWEAR PE • ATENDIMENTO NO WHATSAPP •</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. VITRINE / CATÁLOGO FILTRÁVEL ==================== -->
+    <section id="vitrine" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-[0.25em] text-acid">01 / Catálogo de Coleção</span>
+          <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-wide text-ice mt-2">
+            VITRINE <span class="text-white/40">DO DROP</span>
+          </h2>
+          <p class="text-sm sm:text-base text-muted mt-2 max-w-2xl">
+            Itens ilustrativos de coleção para referência. Clique em qualquer peça para escolher o tamanho e
+            <span class="text-ice">consultar disponibilidade real e valor no WhatsApp</span>.
+          </p>
+        </div>
+
+        <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-graphite border border-acid/30 font-mono text-[11px] uppercase tracking-wider text-acid shrink-0">
+          <span>●</span> Preços &amp; estoque sob consulta
+        </div>
+      </div>
+
+      <!-- Barra de Busca, Filtro por Categoria e Ordenação -->
+      <div class="bg-graphite border border-white/10 rounded-2xl p-4 sm:p-5 mb-8 space-y-4">
+        <div class="flex flex-col lg:flex-row gap-3">
+          <!-- Busca -->
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35m0 0A7.5 7.5 0 1 0 6.5 6.5a7.5 7.5 0 0 0 10.65 10.65Z"/>
+            </svg>
+            <input id="searchInput" type="text" placeholder="Buscar peça (ex: oversized, cargo, conjunto, boné)..."
+                   class="w-full pl-10 pr-4 py-3 rounded-xl bg-void border border-white/10 focus:border-acid focus:outline-none text-sm text-ice placeholder:text-muted font-sans" />
+          </div>
+
+          <!-- Ordenação -->
+          <select id="sortSelect" aria-label="Ordenar vitrine"
+                  class="px-4 py-3 rounded-xl bg-void border border-white/10 focus:border-acid focus:outline-none text-sm text-ice font-mono cursor-pointer">
+            <option value="destaque">Ordenar: Destaque</option>
+            <option value="az">Ordenar: A – Z</option>
+            <option value="za">Ordenar: Z – A</option>
+            <option value="categoria">Ordenar: Categoria</option>
+          </select>
+        </div>
+
+        <!-- Pills de Categoria -->
+        <div id="categoryFilters" class="flex flex-wrap gap-2">
+          <button type="button" data-category="Todos" class="cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-acid text-void font-bold border border-acid transition-colors">Todos</button>
+          <button type="button" data-category="Camisetas" class="cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-void text-ice/80 border border-white/10 hover:border-acid transition-colors">Camisetas</button>
+          <button type="button" data-category="Calças & Bermudas" class="cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-void text-ice/80 border border-white/10 hover:border-acid transition-colors">Calças &amp; Bermudas</button>
+          <button type="button" data-category="Conjuntos" class="cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-void text-ice/80 border border-white/10 hover:border-acid transition-colors">Conjuntos</button>
+          <button type="button" data-category="Acessórios" class="cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-void text-ice/80 border border-white/10 hover:border-acid transition-colors">Acessórios</button>
+        </div>
+      </div>
+
+      <!-- Grade de Produtos (Renderizada via JS) -->
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+
+      <!-- Mensagem quando não houver resultados -->
+      <div id="emptyState" class="hidden text-center py-16 bg-graphite border border-white/10 rounded-2xl">
+        <p class="font-display text-2xl uppercase text-ice">Nenhuma peça encontrada</p>
+        <p class="font-mono text-xs text-muted mt-2">Tente limpar o filtro ou chamar direto no WhatsApp.</p>
+        <button id="resetFiltersBtn" type="button" class="mt-4 px-5 py-2.5 rounded-xl bg-acid text-void font-mono font-bold text-xs uppercase tracking-wider">
+          Mostrar tudo
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SEÇÃO A MARCA / QG ==================== -->
+    <section id="marca" class="py-16 sm:py-24 bg-graphite border-y border-white/10 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5">
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-acid">02 / Sobre o QG</span>
+            <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-wide text-ice mt-2 leading-none">
+              DA COHAB PARA<br />
+              <span class="text-acid">O CABO TODO.</span>
+            </h2>
+            <p class="text-ice/75 text-base leading-relaxed mt-5">
+              A <strong class="text-ice">Dequebrada PE</strong> é uma loja de roupas masculinas estabelecida na
+              <strong class="text-ice">Avenida Eraldo Barros de Souza</strong>, corredor comercial tradicional da Cohab,
+              em Cabo de Santo Agostinho (PE).
+            </p>
+            <p class="text-ice/75 text-base leading-relaxed mt-3">
+              Foco em vestuário e acessórios masculinos, atendimento rápido e transparente — você confere o modelo,
+              escolhe o tamanho e já fecha direto no WhatsApp ou passa na loja.
+            </p>
+          </div>
+
+          <!-- Cards de Credibilidade Real -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-void border border-white/10 p-6">
+              <span class="font-mono text-[11px] uppercase tracking-widest text-acid">Reputação</span>
+              <p class="font-display text-4xl text-ice mt-2">5,0 ★</p>
+              <p class="text-sm text-muted mt-1">Nota máxima registrada no Google para atendimento e experiência local.</p>
+            </div>
+
+            <div class="rounded-2xl bg-void border border-white/10 p-6">
+              <span class="font-mono text-[11px] uppercase tracking-widest text-acid">Operação Ativa</span>
+              <p class="font-display text-4xl text-ice mt-2">2026</p>
+              <p class="text-sm text-muted mt-1">Microempresa formalizada desde 16 de janeiro de 2026 (situação ativa).</p>
+            </div>
+
+            <div class="rounded-2xl bg-void border border-white/10 p-6 sm:col-span-2">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="font-mono text-[11px] uppercase tracking-widest text-acid">Transparência Empresarial</span>
+                  <p class="font-mono text-sm sm:text-base text-ice font-bold mt-2">PABLO LIMA DE SANTANA OLIVEIRA LTDA</p>
+                  <p class="font-mono text-xs text-muted mt-1">CNPJ: 64.533.686/0001-69 • Comércio varejista de vestuário e acessórios</p>
+                </div>
+                <span class="inline-flex items-center self-start sm:self-center gap-2 px-3 py-1.5 rounded-full bg-acid/10 border border-acid/30 font-mono text-[11px] text-acid uppercase tracking-wider shrink-0">
+                  ● CNPJ Ativo
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. LOCALIZAÇÃO & HORÁRIOS ==================== -->
+    <section id="localizacao" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-[0.25em] text-acid">03 / Onde Encontrar</span>
+        <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-wide text-ice mt-2">
+          QG &amp; <span class="text-white/40">HORÁRIOS</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Card de Endereço & Ações Rápidas -->
+        <div class="lg:col-span-7 rounded-2xl bg-graphite border border-white/10 p-6 sm:p-8 flex flex-col justify-between gap-6">
+          <div class="space-y-5">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-muted">Endereço</span>
+              <p id="addressText" class="text-lg sm:text-xl font-semibold text-ice mt-1">
+                Av. Eraldo Barros de Souza, 112 - Cohab<br />
+                Cabo de Santo Agostinho - PE, 54515-110
+              </p>
+            </div>
+
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-muted">Telefone / WhatsApp</span>
+              <p class="mt-1">
+                <a href="tel:+5581999616035" class="font-mono text-xl sm:text-2xl font-bold text-acid hover:underline">
+                  (81) 99961-6035
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-white/10">
+            <button id="copyAddressBtn" type="button"
+                    class="px-4 py-3 rounded-xl bg-void border border-white/15 hover:border-acid text-ice hover:text-acid font-mono text-xs uppercase tracking-wider transition-colors">
+              Copiar Endereço
+            </button>
+            <button id="copyPhoneBtn" type="button"
+                    class="px-4 py-3 rounded-xl bg-void border border-white/15 hover:border-acid text-ice hover:text-acid font-mono text-xs uppercase tracking-wider transition-colors">
+              Copiar Telefone
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Eraldo+Barros+de+Souza,+112+-+Cohab,+Cabo+de+Santo+Agostinho+-+PE,+54515-110"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-acid text-void font-mono font-bold text-xs uppercase tracking-wider btn-acid-shadow">
+              Abrir no Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Tabela de Horários -->
+        <div class="lg:col-span-5 rounded-2xl bg-graphite border border-white/10 p-6 sm:p-8">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs uppercase tracking-widest text-acid">Funcionamento</span>
+            <span id="statusBadgeCard" class="font-mono text-[11px] uppercase tracking-wider text-muted">—</span>
+          </div>
+
+          <ul id="hoursList" class="space-y-3 font-mono text-sm">
+            <li data-day="1" class="flex justify-between py-2 border-b border-white/10 text-ice/80"><span>Segunda-feira</span><span>08:00 – 19:00</span></li>
+            <li data-day="2" class="flex justify-between py-2 border-b border-white/10 text-ice/80"><span>Terça-feira</span><span>08:00 – 19:00</span></li>
+            <li data-day="3" class="flex justify-between py-2 border-b border-white/10 text-ice/80"><span>Quarta-feira</span><span>08:00 – 19:00</span></li>
+            <li data-day="4" class="flex justify-between py-2 border-b border-white/10 text-ice/80"><span>Quinta-feira</span><span>08:00 – 19:00</span></li>
+            <li data-day="5" class="flex justify-between py-2 border-b border-white/10 text-ice/80"><span>Sexta-feira</span><span>08:00 – 19:00</span></li>
+            <li data-day="6" class="flex justify-between py-2 border-b border-white/10 text-ice/80"><span>Sábado</span><span>08:00 – 19:00</span></li>
+            <li data-day="0" class="flex justify-between py-2 text-ice/80"><span>Domingo</span><span>09:00 – 14:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 6. FOOTER ==================== -->
+  <footer class="bg-void border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-display text-2xl tracking-wider text-ice">DEQUEBRADA <span class="text-acid">PE</span></span>
+          <p class="font-mono text-xs text-muted uppercase tracking-wider mt-1">Loja de Roupas Masculinas</p>
+          <p class="text-xs text-muted mt-3 leading-relaxed">
+            Av. Eraldo Barros de Souza, 112 - Cohab<br />
+            Cabo de Santo Agostinho - PE, 54515-110
+          </p>
+        </div>
+
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-acid">Navegação</span>
+          <ul class="mt-3 space-y-2 font-mono text-xs text-ice/80">
+            <li><a href="#topo" class="hover:text-acid transition-colors">Início</a></li>
+            <li><a href="#vitrine" class="hover:text-acid transition-colors">Vitrine / Coleção</a></li>
+            <li><a href="#marca" class="hover:text-acid transition-colors">A Marca / QG</a></li>
+            <li><a href="#localizacao" class="hover:text-acid transition-colors">Localização &amp; Horários</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-acid">Contato &amp; Registro</span>
+          <p class="mt-3 font-mono text-xs text-ice">WhatsApp: <a href="https://wa.me/5581999616035" target="_blank" rel="noopener noreferrer" class="text-acid hover:underline">(81) 99961-6035</a></p>
+          <p class="mt-2 font-mono text-xs text-muted">Pablo Lima de Santana Oliveira Ltda.</p>
+          <p class="font-mono text-xs text-muted">CNPJ: 64.533.686/0001-69</p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[11px] text-muted">
+        <p>© 2026 Dequebrada PE. Todos os direitos reservados.</p>
+        <p>Disponibilidade e valores sujeitos a confirmação via WhatsApp.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
+  <a href="https://wa.me/5581999616035?text=Salve%20Dequebrada%20PE!%20Vim%20pelo%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida."
+     target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp"
+     class="fixed bottom-5 right-5 z-30 flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-acid text-void font-mono font-bold text-xs uppercase tracking-wider shadow-xl hover:scale-105 transition-transform">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.41 1.3-1.94 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.43-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.57.34.07.13.07.72-.17 1.4Z"/>
+    </svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- ==================== MODAL DE DETALHES DA PEÇA ==================== -->
+  <div id="productModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-lg rounded-2xl bg-graphite border border-white/15 overflow-hidden shadow-2xl">
+      <!-- Topo do Modal -->
+      <div class="flex items-start justify-between gap-4 p-5 sm:p-6 border-b border-white/10">
+        <div>
+          <span id="modalCode" class="font-mono text-[11px] uppercase tracking-widest text-acid">DQ-001</span>
+          <h3 id="modalTitle" class="font-display text-2xl sm:text-3xl uppercase tracking-wide text-ice mt-1">Título da Peça</h3>
+          <span id="modalCategory" class="font-mono text-xs text-muted uppercase">Categoria</span>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Fechar modal"
+                class="p-2 rounded-xl bg-void border border-white/10 text-ice hover:border-acid hover:text-acid transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Conteúdo do Modal -->
+      <div class="p-5 sm:p-6 space-y-5">
+        <p id="modalDesc" class="text-sm text-ice/80 leading-relaxed"></p>
+
+        <!-- Seleção de Tamanho -->
+        <div>
+          <span class="block font-mono text-xs uppercase tracking-widest text-muted mb-2.5">Escolha o tamanho</span>
+          <div id="sizeSelector" class="grid grid-cols-4 gap-2">
+            <button type="button" data-size="P" class="size-btn py-2.5 rounded-xl font-mono font-bold text-sm bg-void border border-white/15 text-ice hover:border-acid transition-colors">P</button>
+            <button type="button" data-size="M" class="size-btn py-2.5 rounded-xl font-mono font-bold text-sm bg-acid border border-acid text-void transition-colors">M</button>
+            <button type="button" data-size="G" class="size-btn py-2.5 rounded-xl font-mono font-bold text-sm bg-void border border-white/15 text-ice hover:border-acid transition-colors">G</button>
+            <button type="button" data-size="GG" class="size-btn py-2.5 rounded-xl font-mono font-bold text-sm bg-void border border-white/15 text-ice hover:border-acid transition-colors">GG</button>
+          </div>
+        </div>
+
+        <!-- Observação Opcional -->
+        <div>
+          <label for="modalNote" class="block font-mono text-xs uppercase tracking-widest text-muted mb-2">Observação (opcional)</label>
+          <input id="modalNote" type="text" placeholder="Ex: prefiro na cor preta / retirada na loja"
+                 class="w-full px-4 py-3 rounded-xl bg-void border border-white/15 focus:border-acid focus:outline-none text-sm text-ice placeholder:text-muted" />
+        </div>
+
+        <!-- CTA WhatsApp -->
+        <button id="modalWhatsappBtn" type="button"
+                class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-acid text-void font-mono font-bold text-sm uppercase tracking-wider btn-acid-shadow">
+          Chamar no WhatsApp
+        </button>
+        <p class="text-center font-mono text-[11px] text-muted">
+          Item de vitrine ilustrativa • Valores e estoque confirmados diretamente pela loja.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de Feedback (Copiar Endereço/Telefone) -->
+  <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-acid text-void font-mono font-bold text-xs uppercase tracking-wider shadow-xl">
+    Copiado!
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // --- 1. Dados da Loja ---
+    const WHATSAPP_NUMBER = '5581999616035';
+    const ADDRESS_TEXT = 'Av. Eraldo Barros de Souza, 112 - Cohab, Cabo de Santo Agostinho - PE, 54515-110';
+    const PHONE_TEXT = '(81) 99961-6035';
+
+    // --- 2. Catálogo Ilustrativo de Coleção (Placeholders claramente marcados) ---
+    const PRODUCTS = [
+      {
+        id: 'DQ-01',
+        name: 'Camiseta Oversized Heavy',
+        category: 'Camisetas',
+        badge: 'Sob consulta',
+        desc: 'Modelagem ampla streetwear, gola reforçada e caimento reto. Consulte cores e estampas disponíveis na loja.',
+        accent: 'from-[#1f2412] to-[#111113]',
+        tag: 'DROP // TEES'
+      },
+      {
+        id: 'DQ-02',
+        name: 'Camiseta Basic Premium',
+        category: 'Camisetas',
+        badge: 'Sob consulta',
+        desc: 'Essencial do dia a dia com corte masculino limpo e toque macio. Ideal para compor qualquer kit.',
+        accent: 'from-[#222226] to-[#111113]',
+        tag: 'CORE // ESSENTIALS'
+      },
+      {
+        id: 'DQ-03',
+        name: 'Calça Cargo Street',
+        category: 'Calças & Bermudas',
+        badge: 'Sob consulta',
+        desc: 'Bolsos laterais utilitários, ajuste no tornozelo e visual urbano pesado. Confira grade disponível.',
+        accent: 'from-[#1d2219] to-[#111113]',
+        tag: 'BOTTOMS // CARGO'
+      },
+      {
+        id: 'DQ-04',
+        name: 'Bermuda Cargo Tactel',
+        category: 'Calças & Bermudas',
+        badge: 'Sob consulta',
+        desc: 'Leve, prática e estilosa para o clima de Pernambuco. Perfeita para o rolê ou dia a dia.',
+        accent: 'from-[#25221a] to-[#111113]',
+        tag: 'PE // SUMMER DROP'
+      },
+      {
+        id: 'DQ-05',
+        name: 'Conjunto Street Dry',
+        category: 'Conjuntos',
+        badge: 'Sob consulta',
+        desc: 'Kit completo camiseta + bermuda com identidade urbana. Consulte combinações e tamanhos no WhatsApp.',
+        accent: 'from-[#1c2614] to-[#111113]',
+        tag: 'FULL KIT // 02 PCS'
+      },
+      {
+        id: 'DQ-06',
+        name: 'Boné Aba Curva / Dad Hat',
+        category: 'Acessórios',
+        badge: 'Sob consulta',
+        desc: 'Acabamento limpo e ajuste traseiro para fechar o visual. Consulte modelos no QG.',
+        accent: 'from-[#232328] to-[#111113]',
+        tag: 'ACCESSORIES // CAP'
+      }
+    ];
+
+    // Estado da aplicação
+    let activeCategory = 'Todos';
+    let selectedProduct = null;
+    let selectedSize = 'M';
+
+    // --- 3. Indicador em Tempo Real: Aberto / Fechado ---
+    // Seg-Sáb: 08:00 às 19:00 | Dom: 09:00 às 14:00
+    function updateOpenStatus() {
+      const now = new Date();
+      const day = now.getDay(); // 0 = Domingo, 1 = Segunda ... 6 = Sábado
+      const minutes = now.getHours() * 60 + now.getMinutes();
+
+      let isOpen = false;
+      if (day === 0) {
+        isOpen = minutes >= 9 * 60 && minutes < 14 * 60;
+      } else {
+        isOpen = minutes >= 8 * 60 && minutes < 19 * 60;
+      }
+
+      const label = isOpen ? 'Aberto agora' : 'Fechado agora';
+      const dotClass = isOpen ? 'w-2 h-2 rounded-full bg-acid animate-pulse' : 'w-2 h-2 rounded-full bg-red-500';
+      const textClass = isOpen ? 'text-acid font-bold' : 'text-ice/70';
+
+      // Atualiza Header Desktop, Mobile e Card de Horários
+      const statusDot = document.getElementById('statusDot');
+      const statusText = document.getElementById('statusText');
+      const statusDotMobile = document.getElementById('statusDotMobile');
+      const statusTextMobile = document.getElementById('statusTextMobile');
+      const statusBadgeCard = document.getElementById('statusBadgeCard');
+
+      if (statusDot && statusText) {
+        statusDot.className = dotClass;
+        statusText.textContent = label;
+        statusText.className = textClass;
+      }
+      if (statusDotMobile && statusTextMobile) {
+        statusDotMobile.className = dotClass;
+        statusTextMobile.textContent = label;
+        statusTextMobile.className = textClass;
+      }
+      if (statusBadgeCard) {
+        statusBadgeCard.textContent = label;
+        statusBadgeCard.className = `font-mono text-[11px] uppercase tracking-wider ${isOpen ? 'text-acid' : 'text-red-400'}`;
+      }
+
+      // Destaca o dia atual na tabela de horários
+      document.querySelectorAll('#hoursList li').forEach(li => {
+        if (Number(li.dataset.day) === day) {
+          li.classList.add('text-acid', 'font-bold');
+          li.classList.remove('text-ice/80');
+        }
+      });
+    }
+
+    // --- 4. Renderização do Catálogo ---
+    function getFilteredProducts() {
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+      const sort = document.getElementById('sortSelect').value;
+
+      let list = PRODUCTS.filter(item => {
+        const matchesCat = activeCategory === 'Todos' || item.category === activeCategory;
+        const matchesQuery = !query ||
+          item.name.toLowerCase().includes(query) ||
+          item.category.toLowerCase().includes(query) ||
+          item.desc.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (sort === 'az') list.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+      if (sort === 'za') list.sort((a, b) => b.name.localeCompare(a.name, 'pt-BR'));
+      if (sort === 'categoria') list.sort((a, b) => a.category.localeCompare(b.category, 'pt-BR'));
+
+      return list;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      const empty = document.getElementById('emptyState');
+      const list = getFilteredProducts();
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = list.map(item => `
+        <article class="card-urban group rounded-2xl bg-graphite border border-white/10 overflow-hidden transition-all duration-200 flex flex-col">
+          <!-- Arte Tipográfica / Placeholder Streetwear (sem dependência externa) -->
+          <div class="relative h-52 bg-gradient-to-br ${item.accent} p-5 flex flex-col justify-between border-b border-white/10 overflow-hidden">
+            <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest">
+              <span class="px-2.5 py-1 rounded bg-void/80 text-ice/80 border border-white/10">${item.id}</span>
+              <span class="px-2.5 py-1 rounded bg-acid/15 text-acid border border-acid/30">${item.badge}</span>
+            </div>
+
+            <!-- Grafismo SVG minimalista no fundo -->
+            <svg class="absolute -right-6 -bottom-6 w-36 h-36 text-white/[0.04] group-hover:text-acid/[0.08] transition-colors" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <circle cx="60" cy="60" r="46" stroke="currentColor" stroke-width="6"/>
+              <line x1="20" y1="100" x2="100" y2="20" stroke="currentColor" stroke-width="4"/>
+            </svg>
+
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-acid">${item.tag}</p>
+              <p class="font-display text-3xl uppercase tracking-wider text-ice leading-none mt-1">${item.category}</p>
+            </div>
+          </div>
+
+          <!-- Corpo do Card -->
+          <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl uppercase tracking-wide text-ice group-hover:text-acid transition-colors">${item.name}</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">${item.desc}</p>
+            </div>
+
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+              <div>
+                <span class="block font-mono text-[10px] uppercase text-muted">Valor</span>
+                <span class="font-mono text-xs font-bold text-ice uppercase">Sob consulta</span>
+              </div>
+              <button type="button" data-open-modal="${item.id}"
+                      class="px-4 py-2.5 rounded-xl bg-acid text-void font-mono font-bold text-[11px] uppercase tracking-wider hover:bg-ice transition-colors">
+                Consultar no Zap
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      // Conecta eventos dos botões de cada card
+      grid.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn.dataset.openModal));
+      });
+    }
+
+    // --- 5. Modal de Detalhes + Montagem da Mensagem WhatsApp ---
+    function openModal(productId) {
+      selectedProduct = PRODUCTS.find(p => p.id === productId);
+      if (!selectedProduct) return;
+
+      document.getElementById('modalCode').textContent = selectedProduct.id;
+      document.getElementById('modalTitle').textContent = selectedProduct.name;
+      document.getElementById('modalCategory').textContent = selectedProduct.category;
+      document.getElementById('modalDesc').textContent = selectedProduct.desc;
+      document.getElementById('modalNote').value = '';
+
+      setSelectedSize('M');
+      document.getElementById('productModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('productModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function setSelectedSize(size) {
+      selectedSize = size;
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        const active = btn.dataset.size === size;
+        btn.className = active
+          ? 'size-btn py-2.5 rounded-xl font-mono font-bold text-sm bg-acid border border-acid text-void transition-colors'
+          : 'size-btn py-2.5 rounded-xl font-mono font-bold text-sm bg-void border border-white/15 text-ice hover:border-acid transition-colors';
+      });
+    }
+
+    // --- 6. Copiar Texto com Fallback para iFrame ---
+    function copyText(text, label) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copiado!`);
+      } catch (e) {
+        showToast(`Copie manualmente: ${text}`);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    // --- 7. Inicialização ---
+    document.addEventListener('DOMContentLoaded', () => {
+      updateOpenStatus();
+      setInterval(updateOpenStatus, 60000);
+      renderProducts();
+
+      // Filtros de categoria
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.category;
+          document.querySelectorAll('.cat-btn').forEach(b => {
+            const isCurrent = b === btn;
+            b.className = isCurrent
+              ? 'cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-acid text-void font-bold border border-acid transition-colors'
+              : 'cat-btn px-4 py-2 rounded-xl font-mono text-xs uppercase tracking-wider bg-void text-ice/80 border border-white/10 hover:border-acid transition-colors';
+          });
+          renderProducts();
+        });
+      });
+
+      // Busca e ordenação
+      document.getElementById('searchInput').addEventListener('input', renderProducts);
+      document.getElementById('sortSelect').addEventListener('change', renderProducts);
+      document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+        document.getElementById('searchInput').value = '';
+        document.querySelector('.cat-btn[data-category="Todos"]').click();
+      });
+
+      // Modal events
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('productModal').addEventListener('click', (e) => {
+        if (e.target.id === 'productModal') closeModal();
+      });
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        btn.addEventListener('click', () => setSelectedSize(btn.dataset.size));
+      });
+      document.getElementById('modalWhatsappBtn').addEventListener('click', () => {
+        if (!selectedProduct) return;
+        const note = document.getElementById('modalNote').value.trim();
+        let message = `Salve Dequebrada PE! Vim pelo site e quero consultar disponibilidade:\n`;
+        message += `• Peça: ${selectedProduct.name} (${selectedProduct.id})\n`;
+        message += `• Tamanho: ${selectedSize}\n`;
+        if (note) message += `• Obs: ${note}\n`;
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      // Copiar endereço / telefone
+      document.getElementById('copyAddressBtn').addEventListener('click', () => copyText(ADDRESS_TEXT, 'Endereço'));
+      document.getElementById('copyPhoneBtn').addEventListener('click', () => copyText(PHONE_TEXT, 'Telefone'));
+
+      // Menu mobile
+      document.getElementById('menuToggle').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+      });
+      document.querySelectorAll('#mobileMenu a').forEach(link => {
+        link.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+      });
+    });
+  </script>
+</body>
+</html>
